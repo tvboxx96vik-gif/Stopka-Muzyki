@@ -1,15 +1,15 @@
 {
-  "version": "1.0.13",
-  "versionCode": 14,
-  "notes": "Обновление через GitHub внутри приложения и лицензия © 2026 Vik на телефоне и компьютере.",
+  "version": "1.0.14",
+  "versionCode": 15,
+  "notes": "Вне дома: подсказка про точку доступа, адрес точки доступа на экране приёма, автопоиск через точку доступа.",
   "android": {
-    "file": "STOPKA-Muzyki-Telefon_1.0.13.apk",
-    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.13/STOPKA-Muzyki-Telefon_1.0.13.apk",
-    "sha256": "921415d4376805fe5dbe443097e2fe2019838f2b452a35d88d2990795d5fe102"
+    "file": "STOPKA-Muzyki-Telefon_1.0.14.apk",
+    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.14/STOPKA-Muzyki-Telefon_1.0.14.apk",
+    "sha256": "8fcd44c7beb10d8db0a4e5a805d66b30f669520c03d1ffa31c7a3b03599de5fc"
   },
   "windows": {
-    "file": "STOPKA-Muzyki-Windows_1.0.13.exe",
-    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.13/STOPKA-Muzyki-Windows_1.0.13.exe",
-    "sha256": "8b37aabc7a8b9056bded615228615c5e40a7a4c543bd895c39ba0244481e4873"
+    "file": "STOPKA-Muzyki-Windows_1.0.14.exe",
+    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.14/STOPKA-Muzyki-Windows_1.0.14.exe",
+    "sha256": "114f1b41560611cac1f7d8e5946876a4824e24196244f1faec02910990196567"
   }
 }
