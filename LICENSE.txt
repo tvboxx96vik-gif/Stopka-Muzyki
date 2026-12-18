@@ -1,0 +1,16 @@
+Стопка музыки — Copyright (c) 2026 Vik. All rights reserved.
+
+This application is proprietary software. You may download and use it
+for personal use. Copying, modifying, redistributing, selling,
+or creating derivative works without prior written permission of the
+copyright holder is prohibited. The source code is not published.
+
+Стопка музыки — © 2026 Vik. Все права защищены.
+Скачивание и личное использование разрешены. Копирование, изменение,
+распространение, продажа и создание производных работ без письменного
+разрешения правообладателя запрещены. Исходный код не публикуется.
+
+Стопка музики — © 2026 Vik. Всі права захищені.
+Завантаження та особисте використання дозволені. Копіювання, зміна,
+розповсюдження, продаж і створення похідних робіт без письмового
+дозволу правовласника заборонені. Вихідний код не публікується.
