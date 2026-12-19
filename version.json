@@ -1,15 +1,15 @@
 {
-  "version": "1.0.14",
-  "versionCode": 15,
-  "notes": "Вне дома: подсказка про точку доступа, адрес точки доступа на экране приёма, автопоиск через точку доступа.",
+  "version": "1.0.15",
+  "versionCode": 16,
+  "notes": "Исправлен брандмауэр Windows: работает на русской Windows и при частной, и при общественной сети, доступ только из локальной сети, PIN по-прежнему нужен.",
   "android": {
-    "file": "STOPKA-Muzyki-Telefon_1.0.14.apk",
-    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.14/STOPKA-Muzyki-Telefon_1.0.14.apk",
-    "sha256": "8fcd44c7beb10d8db0a4e5a805d66b30f669520c03d1ffa31c7a3b03599de5fc"
+    "file": "STOPKA-Muzyki-Telefon_1.0.15.apk",
+    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.15/STOPKA-Muzyki-Telefon_1.0.15.apk",
+    "sha256": "684da6627fe5b3435ff4547f22d5d92f0aaa4d1b9455bb1d7b48092158c4ad4a"
   },
   "windows": {
-    "file": "STOPKA-Muzyki-Windows_1.0.14.exe",
-    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.14/STOPKA-Muzyki-Windows_1.0.14.exe",
-    "sha256": "114f1b41560611cac1f7d8e5946876a4824e24196244f1faec02910990196567"
+    "file": "STOPKA-Muzyki-Windows_1.0.15.exe",
+    "url": "https://github.com/tvboxx96vik-gif/Stopka-Muzyki/releases/download/v1.0.15/STOPKA-Muzyki-Windows_1.0.15.exe",
+    "sha256": "843111ed31231a5015c2d29e2c1855e086d2934f203e3a6041f7d8ee41e23679"
   }
 }
